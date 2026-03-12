@@ -1,2 +1,2 @@
 # Joanne
-for it workshop
+for IT workshop
